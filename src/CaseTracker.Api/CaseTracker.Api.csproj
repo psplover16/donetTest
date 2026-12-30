@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!--
+    [考點] .csproj 是專案檔（XML）：定義目標框架與套件參考。
+           [Java對照] 類似 Maven 的 pom.xml / Gradle 的 build.gradle。
+    [考點] net10.0 = .NET 10（LTS，官方支援至 2028-11-14）。
+           舊版 .NET Framework 專案的 TargetFramework 會是 net48 之類，兩者不相容。
+    [考點] NuGet 是 .NET 套件管理員；PackageReference 宣告要還原（restore）的套件，
+           [Java對照] 類似 pom.xml 裡的 <dependency>。
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CaseTracker.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 純 ADO.NET 存取 SQL Server；刻意不用 EF Core（ORM），
+         先看懂原生參數化 T-SQL，之後學 EF Core 才知道它幫你產生什麼 SQL。 -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <!-- 直接參考已修補版本，覆蓋 SqlClient 傳遞相依的舊版（建置警告 NU1903） -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+  </ItemGroup>
+</Project>

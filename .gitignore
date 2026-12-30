@@ -1,0 +1,34 @@
+# .NET 建置產物
+bin/
+obj/
+out/
+TestResults/
+
+# Visual Studio 個人設定
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 本機敏感設定（不要把帳號密碼推上 GitHub）
+appsettings.Local.json
+appsettings.*.local.json
+*.local.json
+secrets.json
+.env
+
+# 資料庫本機檔案
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+
+# 作業系統與編輯器雜項
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

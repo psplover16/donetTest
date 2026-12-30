@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { font-family: "Microsoft JhengHei", system-ui, sans-serif; margin: 0; background: #f4f6f8; color: #1f2937; }
+header { background: #14532d; color: #fff; padding: 24px; }
+header h1 { margin: 0 0 6px; font-size: 26px; }
+.subtitle { margin: 0; opacity: .85; }
+main { max-width: 1100px; margin: 24px auto; padding: 0 16px 40px; display: grid; gap: 20px; }
+.card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.card h2 { margin-top: 0; font-size: 19px; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.stat { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 999px; padding: 6px 14px; }
+.filters, form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+label { display: grid; gap: 4px; font-size: 14px; }
+input, select, textarea { padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; }
+.wide { flex: 1 1 100%; }
+button { padding: 9px 16px; border: 0; border-radius: 8px; background: #15803d; color: #fff; cursor: pointer; font: inherit; }
+button:hover { background: #166534; }
+button.secondary { background: #e2e8f0; color: #1f2937; }
+button.danger { background: #dc2626; }
+.message { min-height: 1.2em; color: #166534; }
+.message.error { color: #dc2626; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 8px; border-bottom: 1px solid #e5e7eb; text-align: left; vertical-align: top; }
+th { background: #f8fafc; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; background: #e0f2fe; }
+.actions { display: flex; gap: 10px; }
